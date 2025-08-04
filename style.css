@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0.3rem;
+  box-sizing: border-box;
+}
+.grid {
+  display: grid;
+  grid-template-areas:
+    "logo logo logo logo logo"
+    "sidebar sidebar banner banner banner"
+    "sidebar sidebar body body body"
+    "foot foot foot foot foot";
+
+  gap: 0.6rem;
+}
+header {
+  background-color: purple;
+  grid-area: logo;
+  height: 2rem;
+}
+nav {
+  background-color: tomato;
+  grid-area: navbar;
+}
+section {
+  background-color: aquamarine;
+  grid-area: banner;
+  height: 5rem;
+}
+aside {
+  background-color: rgb(238, 241, 36);
+  grid-area: sidebar;
+  /* padding: 1rem; */
+  height: 93vh;
+  /* white-space: 2rem; */
+}
+main {
+  background-color: violet;
+  grid-area: body;
+  height: 78vh;
+}
+footer {
+  background-color: rgb(65, 87, 187);
+  grid-area: foot;
+}
